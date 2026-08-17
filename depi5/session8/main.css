@@ -1,0 +1,85 @@
+/* .btn {
+    padding: 10px 20px;
+    background: goldenrod;
+    border: none;
+    color: white;
+    transition: 1s;
+}
+
+.btn:hover {
+    color: black;
+    background: transparent;
+    border: 1px solid goldenrod;
+} */
+
+
+/* .box {
+    width: 300px;
+    height: 300px;
+    background: goldenrod;
+    margin: 100px auto;
+    overflow: hidden;
+        transition: 1s;
+
+}
+.box img  {
+    width: 100%;
+    height: 100%;
+    transform: scale(1.2);
+}
+
+.box:hover{
+     transform: matrix(1, -0.3, 0, 1, 0, 50);
+
+} */
+
+.rooms {
+    width: 80%;
+    height: 350px;
+    margin: 100px auto;
+}
+
+.item {
+    width: 22%;
+    height: 100%;
+    float: left;
+    margin-left: 2%;
+}
+
+.item:hover .item-img img{
+    transform: scale(1.2);
+}
+
+.item-img {
+    width: 100%;
+    height: 75%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 7px;
+
+}
+.item-img button {
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    bottom: 10%;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: rgb(248, 178, 0);
+    color: white;
+    text-transform: uppercase;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.item-img img {
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+}
+
+.item-content {
+    text-align: center;
+    width: 100%;
+    height: 25%;
+}

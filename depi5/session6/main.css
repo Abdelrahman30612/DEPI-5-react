@@ -1,0 +1,60 @@
+/* .box {
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    background: gray;
+    border: 10px rgb(40, 143, 62) solid;
+    outline: 10px red solid;
+    box-sizing: border-box;
+} */
+
+
+/* button {
+    border: none;
+    padding: 10px 20px;
+    background: rgb(144, 218, 144);
+    color: white;
+    border-radius: 5px;
+} */
+
+/* input {
+    border: none;
+    outline: none;
+} */
+/* .red img {
+    width: 100%;
+    height: 100%;
+} */
+.red , .green , .blue {
+    width: 100px;
+    height: 100px;
+}
+
+.red {
+    float: left;
+    background: rgb(255, 0, 0);
+    /* img{
+          width: 100%;
+         height: 100%;
+    } */
+}
+
+
+
+
+.blue {
+    background: blue;
+    margin-bottom: 100px;
+}
+
+.green {
+    background: green;
+        float: left;
+        border-bottom: 5px solid black;
+}
+
+.line {
+    width: 150px;
+    height: 1px;
+    background: blue;
+}

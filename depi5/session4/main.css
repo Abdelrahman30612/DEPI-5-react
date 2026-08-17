@@ -1,0 +1,27 @@
+/* .box {
+    background:red;
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+
+.green {
+    width: 100px;
+    height: 100px;
+    background: green;
+    display: inline-block;
+} */
+
+
+.container {
+    width: 80%;
+    height: 250px;
+    margin:auto;
+}
+
+.item {
+    width: 20%;
+    height: 100%;
+    display: inline-block;
+    margin-left: 10%;
+}
